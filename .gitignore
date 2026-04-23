@@ -1,0 +1,28 @@
+# Build output directories
+bin/
+build/
+_build/
+
+# Qt Creator generated
+*.pro.user
+*.pro.user.*
+.qtcreator/
+
+# MSVC / nmake artifacts
+*.obj
+*.pdb
+*.ilk
+*.exp
+*.lib
+Makefile
+Makefile.Debug
+Makefile.Release
+object_script.*
+.qmake.stash
+
+# Logs
+*.txt
+
+# Windows
+Thumbs.db
+desktop.ini
